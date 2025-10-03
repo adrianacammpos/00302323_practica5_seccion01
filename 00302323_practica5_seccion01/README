@@ -1,0 +1,12 @@
+1. ¿Qué significa className en React?
+En React se utiliza className en lugar de class para asignar clases de CSS, 
+ya que la palabra class está reservada en JavaScript para declarar clases. 
+Funciona igual que el atributo class en HTML, pero adaptado al entorno de React.
+
+2. ¿Las props tienen un límite?
+No, las props no tienen un límite en React. 
+Se pueden pasar tantas props como se necesiten a un componente. 
+Sin embargo, es recomendable mantener un número reducido para que el código sea más legible y, en caso de ser muchas, agruparlas en un objeto o usar contextos.
+
+3. ¿Quién define las props?
+Las props son definidas por el componente padre, que se las pasa al componente hijo. El hijo solo las recibe y las utiliza, pero no las modifica.
